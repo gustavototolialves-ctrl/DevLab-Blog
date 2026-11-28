@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conteúdos sobre programação, tecnologia e inovação para quem quer aprender e evoluir.">
+  <title>DevLab — Aprenda. Crie. Evolua.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="#" aria-label="DevLab início"><span class="brand-mark">&lt;/&gt;</span><span>dev<span class="brand-light">lab</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="#inicio">Início</a>
+        <a href="#artigos">Artigos</a>
+        <a href="#trilhas">Trilhas</a>
+        <a href="#sobre">Sobre</a>
+      </div>
+      <a class="nav-cta" href="#artigos">Explorar conteúdos <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> CONHECIMENTO QUE TRANSFORMA</span>
+          <h1>Seu próximo nível começa com <span>curiosidade.</span></h1>
+          <p>Um espaço para descobrir ideias, aprender programação e acompanhar as novidades que estão moldando o mundo digital.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#artigos">Explorar artigos <span>→</span></a>
+            <a class="button button-ghost" href="#trilhas">Conhecer trilhas</a>
+          </div>
+          <div class="hero-proof"><div class="proof-avatars"><span>JS</span><span>CSS</span><span>AI</span></div><span>Aprenda um pouco todos os dias.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Ilustração de programação">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="code-window">
+            <div class="window-top"><i></i><i></i><i></i><span>seu-proximo-passo.js</span></div>
+            <div class="code-lines">
+              <p><b>01</b> <span class="code-purple">const</span> objetivo = <span class="code-green">"evoluir"</span>;</p>
+              <p><b>02</b> <span class="code-purple">const</span> aprendizado = <span class="code-green">true</span>;</p>
+              <p><b>03</b></p>
+              <p><b>04</b> <span class="code-blue">function</span> <span class="code-yellow">proximoNivel</span>() {</p>
+              <p><b>05</b> &nbsp; <span class="code-purple">return</span> objetivo + <span class="code-green">" 🚀"</span>;</p>
+              <p><b>06</b> }</p>
+              <p><b>07</b></p>
+              <p><b>08</b> <span class="code-comment">// O futuro é construído agora.</span></p>
+            </div>
+          </div>
+          <div class="floating-card card-top"><span class="float-icon">✦</span><div><strong>Aprender</strong><small>é construir possibilidades</small></div></div>
+          <div class="floating-card card-bottom"><span class="float-icon purple">⌘</span><div><strong>Ideias em ação</strong><small>um passo de cada vez</small></div></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>TECNOLOGIA</span><span>·</span><span>PROGRAMAÇÃO</span><span>·</span><span>INOVAÇÃO</span><span>·</span><span>CRIATIVIDADE</span></div>
+    </section>
+
+    <section class="section container" id="artigos">
+      <div class="section-heading">
+        <div><span class="section-kicker">FIQUE POR DENTRO</span><h2>Conteúdos para <span>destravar</span> ideias.</h2><p>Conhecimento direto ao ponto para acompanhar sua evolução.</p></div>
+        <a class="text-link" href="#artigos">Ver todos os conteúdos <span>→</span></a>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="Todos">Todos</button>
+        <button class="filter" data-filter="Programação">Programação</button>
+        <button class="filter" data-filter="Inteligência Artificial">Inteligência artificial</button>
+        <button class="filter" data-filter="Carreira">Carreira</button>
+        <button class="filter" data-filter="Web">Desenvolvimento web</button>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card featured" data-category="Programação">
+          <a href="#" class="article-image image-code" data-open="0" aria-label="Ler artigo sobre lógica de programação"><img src="assets/card-code.svg" alt="Ilustração de código em uma tela"></a>
+          <div class="article-body"><div class="article-meta"><span class="tag tag-blue">PROGRAMAÇÃO</span><span>6 min de leitura</span></div><h3><a href="#" data-open="0">Lógica de programação: o primeiro passo para criar qualquer coisa</a></h3><p>Entenda como organizar ideias e transformar problemas em soluções usando código.</p><div class="article-footer"><span class="author"><span class="author-avatar">DL</span> Equipe DevLab</span><button class="reaction" data-reaction="0" aria-label="Curtir artigo">♡ <span>12</span></button></div></div>
+        </article>
+        <article class="article-card" data-category="Inteligência Artificial">
+          <a href="#" class="article-image image-ai" data-open="1" aria-label="Ler artigo sobre inteligência artificial"><img src="assets/card-ai.svg" alt="Ilustração abstrata de inteligência artificial"></a>
+          <div class="article-body"><div class="article-meta"><span class="tag tag-purple">INTELIGÊNCIA ARTIFICIAL</span><span>5 min de leitura</span></div><h3><a href="#" data-open="1">Inteligência artificial: como ela já faz parte do seu dia</a></h3><p>Veja exemplos práticos de IA e descubra por que esse assunto importa.</p><div class="article-footer"><span class="author"><span class="author-avatar">DL</span> Equipe DevLab</span><button class="reaction" data-reaction="1" aria-label="Curtir artigo">♡ <span>8</span></button></div></div>
+        </article>
+        <article class="article-card" data-category="Web">
+          <a href="#" class="article-image image-web" data-open="2" aria-label="Ler artigo sobre HTML e CSS"><img src="assets/card-web.svg" alt="Ilustração de desenvolvimento web"></a>
+          <div class="article-body"><div class="article-meta"><span class="tag tag-orange">DESENVOLVIMENTO WEB</span><span>7 min de leitura</span></div><h3><a href="#" data-open="2">HTML e CSS: como nasce a estrutura de um site</a></h3><p>Conheça a dupla que está por trás das páginas que você acessa todos os dias.</p><div class="article-footer"><span class="author"><span class="author-avatar">DL</span> Equipe DevLab</span><button class="reaction" data-reaction="2" aria-label="Curtir artigo">♡ <span>21</span></button></div></div>
+        </article>
+        <article class="article-card" data-category="Carreira">
+          <a href="#" class="article-image image-career" data-open="3" aria-label="Ler artigo sobre carreira em tecnologia"><img src="assets/card-career.svg" alt="Ilustração de carreira e crescimento"></a>
+          <div class="article-body"><div class="article-meta"><span class="tag tag-green">CARREIRA</span><span>4 min de leitura</span></div><h3><a href="#" data-open="3">Como montar uma rotina de estudos que funciona de verdade</a></h3><p>Pequenos hábitos e metas realistas podem fazer diferença na sua jornada.</p><div class="article-footer"><span class="author"><span class="author-avatar">DL</span> Equipe DevLab</span><button class="reaction" data-reaction="3" aria-label="Curtir artigo">♡ <span>15</span></button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Nenhum artigo encontrado nessa categoria.</p>
+    </section>
+
+    <section class="learning-section" id="trilhas">
+      <div class="container learning-inner">
+        <div><span class="section-kicker">SUA JORNADA, SEU RITMO</span><h2>Aprender é uma <span>aventura contínua.</span></h2><p>Não precisa saber tudo para começar. Escolha um assunto, dê o primeiro passo e evolua no seu tempo.</p><a class="button button-primary" href="#artigos">Começar a aprender <span>→</span></a></div>
+        <div class="learning-stats"><div class="stat"><strong>01</strong><span>Explore um tema novo</span></div><div class="stat"><strong>02</strong><span>Pratique com projetos</span></div><div class="stat"><strong>03</strong><span>Compartilhe o que aprendeu</span></div></div>
+      </div>
+    </section>
+
+    <section class="about-section container" id="sobre"><div class="about-icon">✳</div><div><span class="section-kicker">SOBRE O DEVLAB</span><h2>Feito para quem tem vontade de <span>ir além.</span></h2><p>O DevLab é um blog de tecnologia criado para compartilhar conhecimento de um jeito simples, visual e acessível. Aqui, curiosidade é o começo de tudo.</p></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#"><span class="brand-mark">&lt;/&gt;</span><span>dev<span class="brand-light">lab</span></span></a><span>© 2026 DevLab. Aprenda. Crie. Evolua.</span><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+
+  <div class="modal" id="articleModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" data-close aria-label="Fechar">×</button><span class="section-kicker" id="modalCategory">ARTIGO</span><h2 id="modalTitle"></h2><p class="modal-lead" id="modalLead"></p><div id="modalContent"></div><div class="modal-bottom"><span>Equipe DevLab</span><button class="reaction modal-reaction" id="modalReaction">♡ Curtir <span></span></button></div></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
